@@ -26,12 +26,6 @@ Right now that mostly means:
 - backend APIs and data pipelines
 - experiments that connect collection, storage, and visualization
 
-## Current Focus
-
-- Building [`carsandbids-labs`](https://github.com/Lukaa98/carsandbids-labs), a small auction-data lab with scraping, storage, analytics, and frontend exploration.
-- Growing stronger across product-minded full-stack work.
-- Turning class, portfolio, and side-project work into cleaner public case studies.
-
 ## Featured Projects
 
 | Project | What it is |
@@ -39,7 +33,6 @@ Right now that mostly means:
 | [`carsandbids-labs`](https://github.com/Lukaa98/carsandbids-labs) | Cars & Bids data pipeline with scraper, backend, and frontend dashboard |
 | [`Portfolio`](https://github.com/Lukaa98/Portfolio) | Personal portfolio site |
 | [`operating-system-proj1`](https://github.com/Lukaa98/operating-system-proj1) | Systems-focused academic project |
-| [`PerScholas-Projects`](https://github.com/Lukaa98/PerScholas-Projects) | Practical web development work |
 
 ## Stack
 
